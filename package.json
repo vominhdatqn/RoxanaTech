@@ -27,7 +27,7 @@
     "framer-motion": "^12.5.0",
     "lodash": "^4.17.21",
     "motion": "^12.5.0",
-    "next": "^15.3.0",
+    "next": "15.3.8",
     "photoswipe": "^5.4.4",
     "rc-slider": "^11.1.8",
     "react": "^19.0.0",
